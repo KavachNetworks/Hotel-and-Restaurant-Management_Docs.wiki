@@ -25,4 +25,5 @@ This is a hotel guest management system software.
 4. Booking portal for receptionists to allow them to book rooms for new customers.
 5. Restaurant page, which the diners can use to book food from the website and pay through the website, making it user friendly.
 6. Orders page, where the chef can see all the orders and fulfill them.
+7. Inventory for room details.
 
